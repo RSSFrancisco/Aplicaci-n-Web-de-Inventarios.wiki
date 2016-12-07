@@ -1,2 +1,14 @@
-Bienvenido a la aplicación web de inventarios:
-El código fuente que se muestra en este repositorio es para ayudar a personas que apenas inician en el mundo de la programación web, no se hace uso de algún modelo de programación, prácticamente la estructura del código fuente es procedimental.
+## Bienvenido a la aplicación web de inventarios
+
+Esta aplicación web fue hecha con las siguientes herramientas de software:
+* NetBeans 8.1
+* Servidor Apache
+* Gestor de Base de Datos MySQL versión 5.6
+Lenguajes de programación usados:
+* PHP7
+* SQL 
+* HTML5(CSS3, JavaScript, HTML)
+
+Se uso programación procedimental con una pequeña parte de POO(Programación Orientada a Objetos)
+Espero les  sirva esta aplicación web con fines educativos o de experimentación. 
+
